@@ -1,0 +1,11 @@
+{
+  "title": "ライオン",
+  "artist": "Berry Goodman",
+  "bpm": 100,
+  "key": "C major",
+  "key_notes": "Some sources list B major; treating as C major for v1. Adjust if chords analysis disagrees.",
+  "sections": ["A", "B", "Sabi"],
+  "drum_feel": "anthemic, punchy kick on 1 & 3, open-hat lifts",
+  "themes": ["強さ", "挑戦", "仲間"],
+  "image_words": ["スタジアムライト", "白い息", "夜空に吼える"]
+}
