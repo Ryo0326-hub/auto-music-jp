@@ -1,0 +1,12 @@
+# Keep large/reference audio local
+data/refs/
+
+# OS / editor fluff
+.DS_Store
+*.swp
+.idea/
+.vscode/
+
+# Python cache (future-proofing)
+__pycache__/
+*.py[cod]
